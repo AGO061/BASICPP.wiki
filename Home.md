@@ -72,7 +72,7 @@ The right definition is:\
 `10 print "hello world"`\
 `20 print "constant content"`
 
-# ///FLAGS:[flag] [flag] ... -> In-file Flags
+# ///FLAGS:[flag] [flag] ... - In-file Flags
 This is a special command, it only works if it is in the FIRST line of a file.bas\
 It allows you to define flags for that program ignoring the command line ones\
 (This command is not mandatory, in case this line is not found, the compiler will use the console args)\
