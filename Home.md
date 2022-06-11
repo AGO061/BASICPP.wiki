@@ -1,6 +1,9 @@
 # Welcome to the BASIC++ wiki!
 
 compilerinstructions.txt is obsolete!
+# The Extensions
+**.bpp** is the basic++ code extension\
+**.bas** is the basic v2 code output of the compiler
 
 # ///;[integer] - Line skip
 defines the number of lines to skip (lines are always in steps of 10)
