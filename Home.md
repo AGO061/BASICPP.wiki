@@ -62,7 +62,8 @@ print "b"
 # ///{[name]<br>[code]<br>}/// - Function - Since R1
 Tired of repetitive tasks?
 Use the functions to paste a specific code over and over
-(Function arguments coming in R4)
+(Function arguments coming in R4)\
+Functions are multiline
 
 ## Example:
 ### Source
