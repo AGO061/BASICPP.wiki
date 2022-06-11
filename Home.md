@@ -71,6 +71,9 @@ Use the functions to paste a specific code over and over
 `10 print "hello world"`\
 `20 print "constant content"`
 
+# ///[name]/// - Use functions/constants
+Use a defined function or constant.
+
 # ///FLAGS:[flag] [flag] ... - In-file Flags
 This is a special command, it only works if it is in the FIRST line of a file.bas\
 It allows you to define flags for that program ignoring the command line ones\
