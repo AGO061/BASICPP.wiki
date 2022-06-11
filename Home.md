@@ -132,7 +132,7 @@ just run the compiler with the -ur flag!\
 \
 if you wish to automatically put in a newline instead of the :, then use the flag -rmc\
 `C64Compiler.exe/.py file.bpp [-rmc or --removecolon]` - Since R1
-(not recommended)\
+(not recommended)
 \
 if you wish to keep comments in your code, use the flag -kc\
 `C64Compiler.exe/.py file.bpp [-kc or --keepcomments]` - Since R1
