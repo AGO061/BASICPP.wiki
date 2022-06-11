@@ -46,11 +46,10 @@ Defines a goto pointer, that allows you to dynamically jump around
 `20 goto 10`<br>
 `30 print "b"`
 
-# ///{[name]\n[code]}/// - Function
-The right definition is:\
-**///{[name]**\
-**[code]**\
-**}///**
+# ///{[name]<br>[code]<br>}/// - Function
+Tired of repetitive tasks?
+Use the functions to paste a specific code over and over
+(Function arguments coming in R4)
 
 ## Example:
 ### Source
@@ -134,4 +133,4 @@ the constant, is actually just a piece of text that gets replaced and you can us
 COMPILER RESULT:\
 `10 w%=int(rnd(1)*2)`\
 `20 if w%=0 then print "you win"`\
-`30 if w%=1 then print "you lose"`\
+`30 if w%=1 then print "you lose"`
