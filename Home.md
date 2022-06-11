@@ -92,7 +92,7 @@ rem to use a function, just use it the same way you would use a constant
 Use a defined function or constant.
 
 # ///FLAGS:[flag] [flag] ... - In-file Flags - Since R3
-This is a special command, it only works if it is in the FIRST line of a file.bas\
+This is a special command, it only works if it is in the FIRST line of a file.bpp\
 It allows you to define flags for that program ignoring the command line ones\
 (This command is not mandatory, in case this line is not found, the compiler will use the console args)\
 Putting this command anywhere else in the file, will result in it getting removed.
@@ -127,20 +127,20 @@ give an error because line 10 does not exist.\
 \
 you can, of course, change this!\
 just run the compiler with the -ur flag!\
-`C64Compiler.exe/.py file.bas [-ur or --userem]` - Since R1
+`C64Compiler.exe/.py file.bpp [-ur or --userem]` - Since R1
 \
 if you wish to automatically put in a newline instead of the :, then use the flag -rmc\
-`C64Compiler.exe/.py file.bas [-rmc or --removecolon]` - Since R1
+`C64Compiler.exe/.py file.bpp [-rmc or --removecolon]` - Since R1
 (not recommended)\
 \
 if you wish to keep comments in your code, use the flag -kc\
-`C64Compiler.exe/.py file.bas [-kc or --keepcomments]` - Since R1
+`C64Compiler.exe/.py file.bpp [-kc or --keepcomments]` - Since R1
 \
 if you wish to add the run at the end of your code, use the flag -r\
-`C64Compiler.exe/.py file.bas [-r or --run]` - Since R2
+`C64Compiler.exe/.py file.bpp [-r or --run]` - Since R2
 \
 if you dont want the compiler to halt at the end, use the flag -ne\
-`C64Compiler.exe/.py file.bas [-ne or --noerrors]` - Since R2
+`C64Compiler.exe/.py file.bpp [-ne or --noerrors]` - Since R2
 
 # More on: Special Uses
 ## Special Use: Constant
