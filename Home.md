@@ -96,7 +96,12 @@ Use a defined function or constant.
 This is a special command, it only works if it is in the FIRST line of a file.bpp\
 It allows you to define flags for that program ignoring the command line ones\
 (This command is not mandatory, in case this line is not found, the compiler will use the console args)\
-Putting this command anywhere else in the file, will result in it getting removed.
+Putting this command anywhere else in the file, will result in it getting removed.\
+\
+**WARNING! IF YOU ARE FACING ERRORS WITH GOTO JUMPS, PLEASE DISABLE THIS OPTION!**\
+**IT'S A KNOWN BUG THAT HAS BEEN FIXED BUT NOT BUILT YET.**\
+**THE FIX WILL COME IN R4**\
+**IF YOU WANT TO USE THIS OPTION IMMEDIATELY, USE THE SOURCE C64Compiler.py FILE.**\
 
 ## Example:
 ### Source
