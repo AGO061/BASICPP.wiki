@@ -1,6 +1,9 @@
 # Welcome to the BASIC++ wiki!
 
 compilerinstructions.txt is obsolete!
+_____
+### Use the [Basic++ Interactive Wiki](https://ago061.github.io/BASICPP/) for a retro experience!
+_____
 # The Extensions - Since R3
 **.bpp** is the basic++ code extension\
 **.bas** is the basic v2 code output of the compiler
