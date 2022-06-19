@@ -101,10 +101,8 @@ It allows you to define flags for that program ignoring the command line ones\
 (This command is not mandatory, in case this line is not found, the compiler will use the console args)\
 Putting this command anywhere else in the file, will result in it getting removed.\
 \
-**WARNING! IF YOU ARE FACING ERRORS WITH GOTO JUMPS, PLEASE DISABLE THIS OPTION!**\
-**IT'S A KNOWN BUG THAT HAS BEEN FIXED BUT NOT BUILT YET.**\
-**THE FIX WILL COME IN R4**\
-**IF YOU WANT TO USE THIS OPTION IMMEDIATELY, USE THE SOURCE C64Compiler.py FILE.**\
+**WARNING! IF YOU ARE USING R3, PLEASE DO NOT USE THIS!**\
+**R3 HAD A BUG WHERE THE CODE WOULD COUNT THE FLAG LINE BUT NOT DISPLAY IT, MAKING GOTOs JUMP TO THE WRONG LINES**\
 
 ## Example:
 ### Source
@@ -122,6 +120,55 @@ rem and here there should be a run
 20 print "This is just a test for flags"
 30 rem and here there should be a run
 run
+```
+
+# Predefined constants - Since R4
+There are some predefined variables that allow the user to speed up the development process and make it easier to make code.\
+_*Every name must be between two ///_\
+_The format of the lines below is [name]:[real value]_
+```
+-------Colors-------
+black:0 - Since R4
+white:1 - Since R4
+red:2 - Since R4
+cyan:3 - Since R4
+purple:4 - Since R4
+green:5 - Since R4
+blue:6 - Since R4
+yellow:7 - Since R4
+orange:8 - Since R4
+brown:9 - Since R4
+lightred:10 - Since R4
+darkgray:11 - Since R4
+gray:12 - Since R4
+lightgreen:13 - Since R4
+lightblue:14 - Since R4
+lightgray:15 - Since R4
+-------RAM Addresses-------
+txtcolor:646 - Since R4
+framecolor:53280 - Since R4
+bgcolor:53281 - Since R4
+charmemory:1024 - Since R4
+colormemory:55296 - Since R4
+-------Useful Shortcuts-------
+clear:print chr$(147) - Since R4
+```
+## Example:
+### Source
+```
+///clear///
+poke ///bgcolor///,///black///
+poke ///framecolor///,///white///
+poke ///txtcolor///,///white///
+print "hello world"
+```
+### Compiled
+```
+10 print chr$(147)
+20 poke 53281,0
+30 poke 53280,1
+40 poke 646,1
+50 print "hello world"
 ```
 # More on: Flags
 for optimization purposes, by default, the ///. will not be replaced by a rem, BUT this makes stuff like this:\
