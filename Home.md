@@ -123,7 +123,7 @@ run
 ```
 
 # Predefined constants - Since R4
-There are some predefined variables that allow the user to speed up the development process and make it easier to make code.\
+There are some predefined constants that allow the user to speed up the development process and make it easier to make code.\
 _*Every name must be between two ///_\
 _The format of the lines below is [name]:[real value]_
 ```
