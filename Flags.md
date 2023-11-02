@@ -2,6 +2,7 @@
 ## Flags have been temporarily removed from R5 Beta (Not compiled)
 The flags command will technically work but it won't change the output in any way, R5 has been all about rewriting basic features\
 and i could not get around doing command line flags.
+***
 This is a special command, it only works if it is in the FIRST line of a file.bpp\
 It allows you to define flags for that program ignoring the command line ones\
 (This command is not mandatory, in case this line is not found, the compiler will use the console args)\
