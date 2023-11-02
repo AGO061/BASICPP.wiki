@@ -1,2 +1,2 @@
 # rem [any] - Since R1
-comments get automatically removed (unless the **-kc** flag is used)
+comments get automatically removed (unless the **-kc** flag[*](https://github.com/AGO061/BASICPP/wiki/Flags#flags-have-been-temporarily-removed-from-r5-beta-not-compiled) is used)
