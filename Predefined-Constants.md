@@ -2,7 +2,7 @@
 There are some predefined constants that allow the user to speed up the development process and make it easier to make code.\
 _*Every name must be between two ///_\
 _The format of the lines below is [name]:[real value]_
-```
+```js
 -------Colors-------
 black:0 - Since R4
 white:1 - Since R4
@@ -27,7 +27,11 @@ bgcolor:53281 - Since R4
 charmemory:1024 - Since R4
 colormemory:55296 - Since R4
 -------Useful Shortcuts-------
+-------In R5 print is ?-------
 clear:print chr$(147) - Since R4
+run:print chr$(131) - Since R5 Beta
+lower:print chr$(14) - Since R5 Beta
+upper:print chr$(142) - Since R5 Beta
 ```
 ## Example:
 ### Source
